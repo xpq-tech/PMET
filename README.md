@@ -1,3 +1,5 @@
+
+
 # PMET
 - Code for [``PMET: Precise Model Editing in a Transformer``](https://arxiv.org/abs/2308.08742)
 
@@ -24,7 +26,7 @@
 
 ### Another example for editing GPT-J (6B) on zsRE dataset using PMET
 
-    python evaluate.py --model_path [your model path] --model_name EleutherAI/gpt-j-6B --hparams_fname EleutherAI_gpt-j-6B-zsre.json --ds_name zsre --num_edits [num]
+    python evaluate.py --model_path [your model path] --model_name EleutherAI/gpt-j-6B --alg_name PMET --hparams_fname EleutherAI_gpt-j-6B-zsre.json --ds_name zsre --num_edits [num]
 
 #### Then just summarize the results
 
